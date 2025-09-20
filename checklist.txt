@@ -1,0 +1,8 @@
+Demo checklist:
+[ ] VM screenshots (network + OS)
+[ ] Attacker console screenshots (http server + DNSChef)
+[ ] Ettercap poisoning screenshot
+[ ] wireshark/tcpdump showing DNS query/response
+[ ] Victim browser screenshot showing fake page
+[ ] commands used (in README)
+[ ] dns-spoof-lab.zip attached or GitHub repo link
